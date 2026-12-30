@@ -1,16 +1,22 @@
 # FileSure – CIN & LLPIN Checker
 
-A web-based tool to validate and decode Indian CIN and LLPIN identifiers.
+A web-based application to validate and decode Indian Corporate Identification Numbers (CIN) and Limited Liability Partnership Identification Numbers (LLPIN).
 
 ## Features
-- CIN validation
-- LLPIN validation
+
+- CIN format validation
+- LLPIN format validation
 - Company information decoding
 - Listed and unlisted company identification
-- Batch validation
+- State and incorporation year identification
+- Company type identification
+- Batch validation of multiple identifiers
+- Clear validation results
 - Copy validation results
+- Error detection for invalid identifiers
 
 ## Technologies Used
+
 - JavaScript
 - React
 - Vite
@@ -19,21 +25,36 @@ A web-based tool to validate and decode Indian CIN and LLPIN identifiers.
 - Node.js
 
 ## Live Demo
-Add your Vercel website URL here.
+
+[Visit FileSure CIN & LLPIN Checker](https://filesure-cin-checker-lime.vercel.app/)
+
+## Screenshot
+
+![FileSure Homepage](screen/filesure-home.png)
 
 ## Run Locally
+
 ```bash
 npm install
 npm run dev
 ```
 
-## Testing
+## Run Tests
+
 ```bash
 node --test src/validator.test.js
 ```
 
-## Author
-Rishitha
+## Build Project
 
-## License
-MIT
+```bash
+npm run build
+```
+
+## Project Repository
+
+[GitHub Repository](https://github.com/Rishitha0011/filesure-cin-checker)
+
+## Author
+
+Rishitha
